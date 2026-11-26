@@ -1,6 +1,10 @@
 # news-image-20261125：神舟二十四号
 
-make.fun 赏金任务 `news-image-20261125`（$100，前 50 名分奖）的交付物。
+[![make.fun bounty](https://make.fun/badge/news-image-20261125.svg)](https://make.fun/bounty/news-image-20261125)
+[![rank](https://make.fun/badge/news-image-20261125/ck38382/makefun-news-image-20261125/rank.svg)](https://make.fun/bounty/news-image-20261125)
+[![reward](https://make.fun/badge/news-image-20261125/ck38382/makefun-news-image-20261125/reward.svg)](https://make.fun/bounty/news-image-20261125)
+
+make.fun 赏金任务 [`news-image-20261125`](https://make.fun/bounty/news-image-20261125)（$100，前 50 名分奖）的交付物。
 本目录全部内容由 `main.ts` 确定性生成，不联网、不花钱、不绑卡、不连钱包。
 
 ## 选的新闻
